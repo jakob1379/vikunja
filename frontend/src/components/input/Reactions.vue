@@ -17,14 +17,11 @@ type ReactionSubject = {
 	taskId: number,
 }
 
-const props = withDefaults(defineProps<ReactionSubject & {
+const props = defineProps<ReactionSubject & {
 	entityId: number,
 	modelValue?: ReactionUsers,
 	disabled?: boolean,
-}>(), {
-	modelValue: undefined,
-	disabled: false,
-})
+}>()
 
 const authStore = useAuthStore()
 const {t} = useI18n()

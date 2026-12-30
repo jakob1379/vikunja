@@ -12,7 +12,10 @@ interface Props {
 }
 
 const props = withDefaults(defineProps<Props>(), {
+	modelValue: undefined,
 	modelModifiers: () => ({}),
+	id: undefined,
+	error: undefined,
 })
 const emit = defineEmits<{
 	'update:modelValue': [value: string | number]

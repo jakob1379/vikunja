@@ -54,6 +54,7 @@ const props = withDefaults(defineProps<{
 	id?: string
 }>(), {
 	placeholder: '',
+	id: undefined,
 })
 
 const emit = defineEmits<{

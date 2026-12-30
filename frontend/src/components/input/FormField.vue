@@ -13,6 +13,10 @@ interface Props {
 }
 
 const props = withDefaults(defineProps<Props>(), {
+	modelValue: undefined,
+	label: undefined,
+	error: undefined,
+	id: undefined,
 	layout: 'stacked',
 })
 const emit = defineEmits<{
